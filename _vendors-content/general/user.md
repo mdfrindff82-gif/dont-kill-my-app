@@ -1,4 +1,4 @@
----
+-9edd8bfb82049dd1ba66ee78ef0579666bdf51a6-
 manufacturer:
     - general
 ---
